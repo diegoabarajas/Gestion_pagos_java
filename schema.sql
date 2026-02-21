@@ -3,6 +3,7 @@
 -- =============================================================================
 
 -- Tabla de pagos. Los nombres de columna en snake_case para consistencia con SQL.
+-- Restriccion UNIQUE: evita duplicados (idempotencia). Crea indice unico implicito para busqueda rapida.
 CREATE TABLE IF NOT EXISTS payments (
     id                BIGSERIAL PRIMARY KEY,
     numero_credito    VARCHAR(100) NOT NULL,
